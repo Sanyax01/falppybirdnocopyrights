@@ -170,7 +170,7 @@ namespace falppybirdnocopyrights
 
                     double topPipeBottomY = new Random().Next(-120, 0);
                     Canvas.SetTop(pair.TopPipe, topPipeBottomY);
-                    Canvas.SetTop(pair.BottomPipe, topPipeBottomY + pair.TopPipe.Height + new Random().Next(140, 180));
+                    Canvas.SetTop(pair.BottomPipe, topPipeBottomY + pair.TopPipe.Height + new Random().Next(120, 180));//100 es 140 
                     pair.Passed = false; 
                 }
 
@@ -211,7 +211,7 @@ namespace falppybirdnocopyrights
                 {
                     Rectangle raindrop = new Rectangle
                     {
-                        Width = 5,
+                        Width = 2,
                         Height = 15,
                         Fill = Brushes.Blue
                     };
@@ -307,7 +307,7 @@ namespace falppybirdnocopyrights
             }
         }
 
-        private static ImageBrush Kepek(string szo)//AI tok bonyolult, szerinte majd megertewm
+        private static ImageBrush Kepek(string szo)//AI tok bonyolult, szerintem majd megertewm
         {
             string fileName = "normal.png"; // default
 
