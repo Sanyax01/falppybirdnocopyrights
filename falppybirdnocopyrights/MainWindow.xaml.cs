@@ -66,7 +66,7 @@ namespace falppybirdnocopyrights
             timer.Interval = TimeSpan.FromMilliseconds(20);
             timer.Tick += Timer_Tick;
 
-            // Generate initial pipes in code
+            
             InitializePipes();
         }
 
